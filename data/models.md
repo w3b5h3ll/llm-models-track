@@ -1,6 +1,6 @@
 # 关注模型参数
 
-数据最后变更采集时间（UTC）：2026-12-01T17:32:35+00:00
+数据最后变更采集时间（UTC）：2026-12-02T22:51:55+00:00
 
 每次检查的时间见 Actions 日志；下表仅在数据变化时更新。未知表示来源未提供。
 
@@ -41,6 +41,7 @@
 | z-ai/glm-5.3-flashx | 1000000 | 未知 | 128000 | text, image, video, file | text | 是 | 是 | [官方（旧快照）](https://docs.z.ai/guides/vlm/glm-5.3-flash.md) |
 | z-ai/glm-5.3-flashx-legal | 1048576 | 未知 | 131072 | text, image, video | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | z-ai/glm-5.3-prime | 1000000 | 未知 | 131072 | text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
+| z-ai/glm-5.4 | 1048576 | 未知 | 943718 | text, image, video | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 
 优先显示同型号的官方规格，官方未列字段不使用平台值补齐。未核实官方规格的条目标为聚合平台。
 

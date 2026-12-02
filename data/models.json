@@ -1,6 +1,6 @@
 {
   "source_url": "https://openrouter.ai/api/v1/models",
-  "changed_at": "2026-12-01T17:32:35+00:00",
+  "changed_at": "2026-12-02T22:51:55+00:00",
   "models": [
     {
       "provider": "anthropic",
@@ -2019,7 +2019,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 943718,
         "input_modalities": [
           "text",
           "image",
@@ -2270,6 +2270,52 @@
         "max_output_tokens": 131072,
         "input_modalities": [
           "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tool_call": true,
+        "reasoning": true,
+        "track": "auto"
+      },
+      "basis": "platform",
+      "official": null,
+      "official_status": "not_configured",
+      "official_note": "尚未为此型号核对官方规格"
+    },
+    {
+      "provider": "z-ai",
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "source": "https://openrouter.ai/api/v1/models",
+      "scope": "OpenRouter model catalog; output limit from top_provider",
+      "context_tokens": 1048576,
+      "max_input_tokens": null,
+      "max_output_tokens": 943718,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tool_call": true,
+      "reasoning": true,
+      "track": "auto",
+      "platform": {
+        "provider": "z-ai",
+        "id": "z-ai/glm-5.4",
+        "name": "Z.ai: GLM 5.4",
+        "source": "https://openrouter.ai/api/v1/models",
+        "scope": "OpenRouter model catalog; output limit from top_provider",
+        "context_tokens": 1048576,
+        "max_input_tokens": null,
+        "max_output_tokens": 943718,
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
