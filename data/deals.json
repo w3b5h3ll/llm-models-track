@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T22:51:56+00:00",
+  "checked_at": "2026-12-04T02:06:18+00:00",
   "deals": [
     {
       "id": "openrouter-free-models",
@@ -16,9 +16,9 @@
         "url": "https://openrouter.ai/docs/api-reference/limits",
         "quote": "Free usage limits: If you’re using a free model variant (with an ID ending in :), the following limits apply:"
       },
-      "status": "active",
-      "note": "",
-      "verified_at": "2026-10-18T19:19:07+00:00"
+      "status": "stale",
+      "note": "官方页面已找不到活动原文，请人工复核或移除",
+      "verified_at": "2026-12-04T02:06:18+00:00"
     },
     {
       "id": "siliconflow-free-llms",
