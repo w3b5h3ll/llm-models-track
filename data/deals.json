@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T15:29:47+00:00",
+  "checked_at": "2026-12-11T16:37:28+00:00",
   "deals": [
     {
       "id": "openrouter-free-models",
@@ -18,7 +18,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-10T15:29:47+00:00"
+      "verified_at": "2026-12-11T16:37:28+00:00"
     },
     {
       "id": "siliconflow-free-llms",
@@ -75,7 +75,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-10T15:29:47+00:00"
+      "verified_at": "2026-12-11T16:37:28+00:00"
     },
     {
       "id": "aliyun-bailian-free-quota",
