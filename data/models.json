@@ -1,6 +1,6 @@
 {
   "source_url": "https://openrouter.ai/api/v1/models",
-  "changed_at": "2026-12-10T15:29:46+00:00",
+  "changed_at": "2026-12-12T15:41:46+00:00",
   "models": [
     {
       "provider": "anthropic",
@@ -525,7 +525,7 @@
       "scope": "OpenRouter model catalog; output limit from top_provider",
       "context_tokens": 1048576,
       "max_input_tokens": null,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 393216,
       "input_modalities": [
         "text",
         "image"
@@ -544,7 +544,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 393216,
         "input_modalities": [
           "text",
           "image"
@@ -1529,6 +1529,54 @@
       "official_note": "尚未为此型号核对官方规格"
     },
     {
+      "provider": "openai",
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "source": "https://openrouter.ai/api/v1/models",
+      "scope": "OpenRouter model catalog; output limit from top_provider",
+      "context_tokens": 1050000,
+      "max_input_tokens": null,
+      "max_output_tokens": 128000,
+      "input_modalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tool_call": true,
+      "reasoning": true,
+      "track": "auto",
+      "platform": {
+        "provider": "openai",
+        "id": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "source": "https://openrouter.ai/api/v1/models",
+        "scope": "OpenRouter model catalog; output limit from top_provider",
+        "context_tokens": 1050000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_modalities": [
+          "file",
+          "image",
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tool_call": true,
+        "reasoning": true,
+        "track": "auto"
+      },
+      "basis": "platform",
+      "official": null,
+      "official_status": "not_configured",
+      "official_note": "尚未为此型号核对官方规格"
+    },
+    {
       "provider": "qwen",
       "id": "qwen/qwen3.8-2.4t-a95b",
       "name": "Qwen: Qwen3.8 2.4T A95B",
@@ -1627,7 +1675,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1024000,
         "max_input_tokens": null,
-        "max_output_tokens": 235929,
+        "max_output_tokens": 65536,
         "input_modalities": [
           "text",
           "image",
