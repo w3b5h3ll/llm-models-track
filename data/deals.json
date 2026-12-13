@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T15:41:48+00:00",
+  "checked_at": "2026-12-13T14:34:53+00:00",
   "deals": [
     {
       "id": "openrouter-free-models",
@@ -18,7 +18,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-12T15:41:48+00:00"
+      "verified_at": "2026-12-13T14:34:53+00:00"
     },
     {
       "id": "siliconflow-free-llms",
@@ -35,9 +35,9 @@
         "url": "https://siliconflow.cn/pricing",
         "quote": "tencent/Hunyuan-MT-7B\n免费\n免费\n-"
       },
-      "status": "active",
-      "note": "",
-      "verified_at": "2026-10-18T19:19:07+00:00"
+      "status": "stale",
+      "note": "本次无法访问来源页面，保留上次核实的证据",
+      "verified_at": "2026-12-13T14:34:53+00:00"
     },
     {
       "id": "deepseek-offpeak",
@@ -75,7 +75,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-12T15:41:48+00:00"
+      "verified_at": "2026-12-13T14:34:53+00:00"
     },
     {
       "id": "aliyun-bailian-free-quota",
