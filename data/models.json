@@ -1,6 +1,6 @@
 {
   "source_url": "https://openrouter.ai/api/v1/models",
-  "changed_at": "2026-12-14T15:53:20+00:00",
+  "changed_at": "2026-12-15T20:28:08+00:00",
   "models": [
     {
       "provider": "anthropic",
@@ -525,7 +525,7 @@
       "scope": "OpenRouter model catalog; output limit from top_provider",
       "context_tokens": 1048576,
       "max_input_tokens": null,
-      "max_output_tokens": 384000,
+      "max_output_tokens": 943718,
       "input_modalities": [
         "text",
         "image"
@@ -544,7 +544,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 384000,
+        "max_output_tokens": 943718,
         "input_modalities": [
           "text",
           "image"
@@ -1719,7 +1719,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1024000,
         "max_input_tokens": null,
-        "max_output_tokens": 900000,
+        "max_output_tokens": 131072,
         "input_modalities": [
           "text",
           "image",
