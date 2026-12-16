@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T20:28:10+00:00",
+  "checked_at": "2026-12-16T12:34:42+00:00",
   "deals": [
     {
       "id": "openrouter-free-models",
@@ -18,7 +18,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-15T20:28:10+00:00"
+      "verified_at": "2026-12-16T12:34:42+00:00"
     },
     {
       "id": "siliconflow-free-llms",
@@ -75,7 +75,7 @@
       },
       "status": "stale",
       "note": "官方页面已找不到活动原文，请人工复核或移除",
-      "verified_at": "2026-12-15T20:28:10+00:00"
+      "verified_at": "2026-12-16T12:34:42+00:00"
     },
     {
       "id": "aliyun-bailian-free-quota",
@@ -130,9 +130,9 @@
         "url": "https://cloud.tencent.com/document/product/1729/97731",
         "quote": "首次开通腾讯混元大模型服务后，混元生文将发放一定量级的免费调用额度，供您测试体验。免费调用额度将以一次性的免费资源包的形式发放，并在计费结算时优先扣减。"
       },
-      "status": "active",
-      "note": "",
-      "verified_at": "2026-10-20T05:18:09+00:00"
+      "status": "stale",
+      "note": "官方页面已找不到活动原文，请人工复核或移除",
+      "verified_at": "2026-12-16T12:34:42+00:00"
     }
   ],
   "pending": [],
