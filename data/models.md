@@ -1,6 +1,6 @@
 # 关注模型参数
 
-数据最后变更采集时间（UTC）：2026-12-15T20:28:08+00:00
+数据最后变更采集时间（UTC）：2026-12-16T12:34:40+00:00
 
 每次检查的时间见 Actions 日志；下表仅在数据变化时更新。未知表示来源未提供。
 
@@ -37,6 +37,7 @@
 | qwen/qwen3.8-2.4t-a95b | 262144 | 未知 | 未知 | 未知 | 未知 | 未知 | 是 | [官方](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/raw/main/README.md) |
 | qwen/qwen3.8-27b | 262144 | 未知 | 未知 | text, image, video | 未知 | 未知 | 是 | [官方](https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md) |
 | qwen/qwen3.8-flash | 1000000 | 未知 | 未知 | 未知 | 未知 | 是 | 是 | [官方](https://www.alibabacloud.com/help/en/model-studio/text-generation-model) |
+| qwen/qwen3.8-flash-next | 262144 | 未知 | 32768 | text, image, video | text | 是 | 是 | [聚合平台](https://openrouter.ai/api/v1/models) |
 | qwen/qwen3.8-max-0902 | 1000000 | 未知 | 未知 | 未知 | 未知 | 是 | 是 | [官方（旧快照）](https://www.alibabacloud.com/help/en/model-studio/text-generation-model) |
 | qwen/qwen3.8-max-prime | 1000000 | 未知 | 131072 | text, image, video | text | 是 | 是 | [聚合平台](https://openrouter.ai/api/v1/models) |
 | qwen/qwen3.8-omni-flash | 1000000 | 思考 983616；非思考 991808 | 131072 | text, image, audio, video | text | 是 | 是 | [官方（旧快照）](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash) |
