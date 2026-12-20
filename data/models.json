@@ -1,6 +1,6 @@
 {
   "source_url": "https://openrouter.ai/api/v1/models",
-  "changed_at": "2026-12-19T06:32:55+00:00",
+  "changed_at": "2026-12-20T06:40:59+00:00",
   "models": [
     {
       "provider": "anthropic",
@@ -525,7 +525,7 @@
       "scope": "OpenRouter model catalog; output limit from top_provider",
       "context_tokens": 1048576,
       "max_input_tokens": null,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 393216,
       "input_modalities": [
         "text",
         "image"
@@ -544,7 +544,7 @@
         "scope": "OpenRouter model catalog; output limit from top_provider",
         "context_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 393216,
         "input_modalities": [
           "text",
           "image"
@@ -2087,7 +2087,7 @@
       "max_input_tokens_non_thinking": 991808,
       "context_extended_tokens": null,
       "official_status": "failed",
-      "official_note": "官方字段解析失败：context_tokens"
+      "official_note": "官方页面身份或结构校验失败"
     },
     {
       "provider": "qwen",
