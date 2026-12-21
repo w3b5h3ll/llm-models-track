@@ -1,6 +1,6 @@
 # 关注模型参数
 
-数据最后变更采集时间（UTC）：2026-12-20T06:40:59+00:00
+数据最后变更采集时间（UTC）：2026-12-21T07:25:49+00:00
 
 每次检查的时间见 Actions 日志；下表仅在数据变化时更新。未知表示来源未提供。
 
@@ -17,7 +17,7 @@
 | deepseek/deepseek-v4.1-flash-1017 | 1048576 | 未知 | 393216 | text, image | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | deepseek/deepseek-v4.1-flash-1214 | 1048576 | 未知 | 943718 | text, image | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | moonshotai/kimi-k3 | 1000000 | 未知 | 未知 | text, image, video | 未知 | 未知 | 是 | [官方](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart) |
-| moonshotai/kimi-k3.1-pro | 1048576 | 未知 | 693000 | text, image, video | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
+| moonshotai/kimi-k3.1-pro | 1048576 | 未知 | 943718 | text, image, video | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-5.6-cyber | 400000 | 未知 | 128000 | text, image | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6-astra | 1050000 | 未知 | 128000 | text, image | text | 是 | 是 | [官方](https://developers.openai.com/api/docs/models/gpt-6-astra) |
 | openai/gpt-6-astra-pro | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台](https://openrouter.ai/api/v1/models) |
