@@ -1,6 +1,6 @@
 {
   "source_url": "https://openrouter.ai/api/v1/models",
-  "changed_at": "2026-12-21T07:25:49+00:00",
+  "changed_at": "2026-12-22T07:39:01+00:00",
   "models": [
     {
       "provider": "anthropic",
@@ -250,6 +250,7 @@
       ],
       "tool_call": true,
       "reasoning": true,
+      "track": "kept",
       "platform": {
         "provider": "anthropic",
         "id": "anthropic/claude-opus-5.5",
@@ -268,7 +269,8 @@
           "text"
         ],
         "tool_call": true,
-        "reasoning": true
+        "reasoning": true,
+        "track": "kept"
       },
       "basis": "official",
       "official": {
@@ -322,13 +324,57 @@
         "scope": "Anthropic 官方 Claude API",
         "label": "官方 API",
         "evidence_updated_at": "2026-09-29T15:24:03+00:00",
-        "status": "verified"
+        "status": "stale"
       },
       "max_input_tokens_thinking": null,
       "max_input_tokens_non_thinking": null,
       "context_extended_tokens": null,
-      "official_status": "verified",
-      "official_note": ""
+      "official_status": "failed",
+      "official_note": "官方页面身份或结构校验失败"
+    },
+    {
+      "provider": "anthropic",
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "source": "https://openrouter.ai/api/v1/models",
+      "scope": "OpenRouter model catalog; output limit from top_provider",
+      "context_tokens": 1000000,
+      "max_input_tokens": null,
+      "max_output_tokens": 128000,
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tool_call": true,
+      "reasoning": true,
+      "platform": {
+        "provider": "anthropic",
+        "id": "anthropic/claude-opus-5.6",
+        "name": "Anthropic: Claude Opus 5.6",
+        "source": "https://openrouter.ai/api/v1/models",
+        "scope": "OpenRouter model catalog; output limit from top_provider",
+        "context_tokens": 1000000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tool_call": true,
+        "reasoning": true
+      },
+      "basis": "platform",
+      "official": null,
+      "official_status": "not_configured",
+      "official_note": "尚未为此型号核对官方规格"
     },
     {
       "provider": "anthropic",
@@ -348,6 +394,7 @@
       ],
       "tool_call": true,
       "reasoning": true,
+      "track": "kept",
       "platform": {
         "provider": "anthropic",
         "id": "anthropic/claude-sonnet-5.5",
@@ -366,7 +413,8 @@
           "text"
         ],
         "tool_call": true,
-        "reasoning": true
+        "reasoning": true,
+        "track": "kept"
       },
       "basis": "official",
       "official": {
@@ -420,13 +468,57 @@
         "scope": "Anthropic 官方 Claude API",
         "label": "官方 API",
         "evidence_updated_at": "2026-09-29T15:24:03+00:00",
-        "status": "verified"
+        "status": "stale"
       },
       "max_input_tokens_thinking": null,
       "max_input_tokens_non_thinking": null,
       "context_extended_tokens": null,
-      "official_status": "verified",
-      "official_note": ""
+      "official_status": "failed",
+      "official_note": "官方页面身份或结构校验失败"
+    },
+    {
+      "provider": "anthropic",
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "source": "https://openrouter.ai/api/v1/models",
+      "scope": "OpenRouter model catalog; output limit from top_provider",
+      "context_tokens": 1000000,
+      "max_input_tokens": null,
+      "max_output_tokens": 128000,
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tool_call": true,
+      "reasoning": true,
+      "platform": {
+        "provider": "anthropic",
+        "id": "anthropic/claude-sonnet-5.6",
+        "name": "Anthropic: Claude Sonnet 5.6",
+        "source": "https://openrouter.ai/api/v1/models",
+        "scope": "OpenRouter model catalog; output limit from top_provider",
+        "context_tokens": 1000000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tool_call": true,
+        "reasoning": true
+      },
+      "basis": "platform",
+      "official": null,
+      "official_status": "not_configured",
+      "official_note": "尚未为此型号核对官方规格"
     },
     {
       "provider": "deepseek",
@@ -1472,6 +1564,48 @@
           "text"
         ],
         "tool_call": true,
+        "reasoning": true,
+        "track": "auto"
+      },
+      "basis": "platform",
+      "official": null,
+      "official_status": "not_configured",
+      "official_note": "尚未为此型号核对官方规格"
+    },
+    {
+      "provider": "openai",
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "source": "https://openrouter.ai/api/v1/models",
+      "scope": "OpenRouter model catalog; output limit from top_provider",
+      "context_tokens": 1050000,
+      "max_input_tokens": null,
+      "max_output_tokens": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tool_call": false,
+      "reasoning": true,
+      "track": "auto",
+      "platform": {
+        "provider": "openai",
+        "id": "openai/gpt-6.2-cyber",
+        "name": "OpenAI: GPT-6.2 Cyber",
+        "source": "https://openrouter.ai/api/v1/models",
+        "scope": "OpenRouter model catalog; output limit from top_provider",
+        "context_tokens": 1050000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tool_call": false,
         "reasoning": true,
         "track": "auto"
       },

@@ -1,6 +1,6 @@
 # 关注模型参数
 
-数据最后变更采集时间（UTC）：2026-12-21T07:25:49+00:00
+数据最后变更采集时间（UTC）：2026-12-22T07:39:01+00:00
 
 每次检查的时间见 Actions 日志；下表仅在数据变化时更新。未知表示来源未提供。
 
@@ -11,8 +11,10 @@
 | anthropic/claude-mythos-5 | 1000000 | 未知 | 128000 | text, image, file | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | anthropic/claude-mythos-5.1 | 1000000 | 未知 | 128000 | text, image, file | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | anthropic/claude-mythos-5.2 | 1000000 | 未知 | 128000 | text, image, file | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
-| anthropic/claude-opus-5.5 | 1000000 | 未知 | 128000 | text, image | text | 是 | 是 | [官方](https://docs.anthropic.com/en/docs/about-claude/models/overview) |
-| anthropic/claude-sonnet-5.5 | 1000000 | 未知 | 128000 | text, image | text | 是 | 是 | [官方](https://docs.anthropic.com/en/docs/about-claude/models/overview) |
+| anthropic/claude-opus-5.5 | 1000000 | 未知 | 128000 | text, image | text | 是 | 是 | [官方（旧快照）](https://docs.anthropic.com/en/docs/about-claude/models/overview) |
+| anthropic/claude-opus-5.6 | 1000000 | 未知 | 128000 | text, image, file | text | 是 | 是 | [聚合平台](https://openrouter.ai/api/v1/models) |
+| anthropic/claude-sonnet-5.5 | 1000000 | 未知 | 128000 | text, image | text | 是 | 是 | [官方（旧快照）](https://docs.anthropic.com/en/docs/about-claude/models/overview) |
+| anthropic/claude-sonnet-5.6 | 1000000 | 未知 | 128000 | text, image, file | text | 是 | 是 | [聚合平台](https://openrouter.ai/api/v1/models) |
 | deepseek/deepseek-v4.1-flash | 1000000 | 未知 | 384000 | text, image | 未知 | 是 | 是 | [官方](https://api-docs.deepseek.com/quick_start/pricing/) |
 | deepseek/deepseek-v4.1-flash-1017 | 1048576 | 未知 | 393216 | text, image | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | deepseek/deepseek-v4.1-flash-1214 | 1048576 | 未知 | 943718 | text, image | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
@@ -31,6 +33,7 @@
 | openai/gpt-6.1-terra-pro | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6.2-astra | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6.2-astra-pro | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
+| openai/gpt-6.2-cyber | 1050000 | 未知 | 128000 | text | text | 否 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6.2-sol | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6.2-sol-pro | 1050000 | 未知 | 128000 | file, image, text | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
 | openai/gpt-6.3-astra | 1050000 | 未知 | 128000 | file, image, text, audio | text | 是 | 是 | [聚合平台（自动追踪）](https://openrouter.ai/api/v1/models) |
